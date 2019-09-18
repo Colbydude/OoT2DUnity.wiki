@@ -1,4 +1,4 @@
-# OoT2D Code Style Guide
+# OoT2DUnity Code Style Guide
 
 ## Example Class
 ```c#
@@ -35,7 +35,7 @@ public class MyMonoBehaviour : MonoBehaviour
 
     #region Methods
     /// <summary>
-    /// Description
+    /// Description.
     /// </summary>
     /// <param name="vector">Param description.</param>
     public void Baz(Vector2 vector)
@@ -44,7 +44,7 @@ public class MyMonoBehaviour : MonoBehaviour
     }
 
     /// <summary>
-    /// Description
+    /// Description.
     /// </summary>
     private void Bat()
     {
