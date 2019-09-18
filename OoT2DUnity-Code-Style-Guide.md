@@ -72,7 +72,7 @@ public class MyMonoBehaviour : MonoBehaviour
 - Unity Event Handlers should have `Awake()` and/or `Start()` (since they're basically constructors) at the top, with the following handlers in alphabetical order.
 - Unity Event Handlers can implicitly imply `private` for quick identification.
 - Methods should have a curly brace on a new line, while blocked statements in methods should have curly braces on the same line.
-- `#region` tags are optional.
+- `#region` tags showcased in the example class are optional.
 - Methods should be ordered as:
   - `public`
   - `protected`
