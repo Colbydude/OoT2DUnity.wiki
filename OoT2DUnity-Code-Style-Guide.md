@@ -2,6 +2,7 @@
 
 ## Example Class
 ```c#
+using System;
 using UnityEngine;
 
 [RequireComponent(typeof(SpriteRenderer))]
@@ -20,6 +21,7 @@ public class MyMonoBehaviour : MonoBehaviour
 
     // Private members.
     private int bar;
+    private int bat;
 
     #region Unity MonoBehaviour Event Handlers
     void Awake()
@@ -57,3 +59,24 @@ public class MyMonoBehaviour : MonoBehaviour
     #endregion
 }
 ```
+
+## Details
+- Using statements should be in alphabetical order.
+- Members should be ordered as:
+  - `public`
+  - `public { get; set; }`
+  - `protected`
+  - `private`
+- Public fields can be specified in order of relevance/convenience.
+- Remaining members should be in alphabetical order.
+- Unity Event Handlers should have `Awake()` and/or `Start()` (since they're basically constructors) at the top, with the following handlers in alphabetical order.
+- Unity Event Handlers can implicitly imply `private` for quick identification.
+- Methods should have a curly brace on a new line, while blocked statements in methods should have curly braces on the same line.
+- `#region` tags are optional.
+- Methods should be ordered as:
+  - `public`
+  - `protected`
+  - `private`
+- Methods can be grouped based on functionality and convenience to override the previous order, but should ideally be grouped in `#region` tags.
+- Soft line-width of 120 characters.
+- Indentation of 4 spaces.
